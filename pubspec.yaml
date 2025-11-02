@@ -1,0 +1,36 @@
+name: modul_10
+description: "A Flutter project for GUI, Navigation, and API Integration with JSON Serialization"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Paket untuk HTTP request (API)
+  http: ^1.1.0
+
+  # Paket untuk anotasi JSON
+  json_annotation: ^4.9.0
+
+  # Paket untuk teks deskripsi yang bisa "read more"
+  readmore: ^2.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+  # Paket untuk generator kode JSON
+  build_runner: ^2.4.8
+  json_serializable: ^6.7.1
+
+flutter:
+  uses-material-design: true
